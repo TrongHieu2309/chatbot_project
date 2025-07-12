@@ -1,0 +1,3074 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_56a2ac97647b06843fde4e0899ec7cc6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+      
+        <script>
+            function sendCity(city) {
+                if (window.pywebview) {
+                    window.pywebview.api.receive_city(city);
+                } else {
+                    // Chuyển hướng URL để wxPython nhận
+                    window.location.href = "city://" + encodeURIComponent(city);
+                }
+            }
+        </script>
+    
+    
+            <div class="folium-map" id="map_56a2ac97647b06843fde4e0899ec7cc6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_56a2ac97647b06843fde4e0899ec7cc6 = L.map(
+                "map_56a2ac97647b06843fde4e0899ec7cc6",
+                {
+                    center: [15.87, 105.81],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0cdd74a7059bd7aa0a5e54718317c06f = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0cdd74a7059bd7aa0a5e54718317c06f.addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var marker_16f9f77c0b04cce7c85112ef20a356c3 = L.marker(
+                [21.0285, 105.8542],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_e2a094a567a4996df3422188e31db115 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6ff30d6e2dbb7375a8bee31ba54fdfb2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_58f38adfaba11a570e85436037d65525 = $(`<div id="html_58f38adfaba11a570e85436037d65525" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Hà Nội")'>Chọn Hà Nội</a></div>`)[0];
+                popup_6ff30d6e2dbb7375a8bee31ba54fdfb2.setContent(html_58f38adfaba11a570e85436037d65525);
+            
+        
+
+        marker_16f9f77c0b04cce7c85112ef20a356c3.bindPopup(popup_6ff30d6e2dbb7375a8bee31ba54fdfb2)
+        ;
+
+        
+    
+    
+            marker_16f9f77c0b04cce7c85112ef20a356c3.bindTooltip(
+                `<div>
+                     Hà Nội
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_16f9f77c0b04cce7c85112ef20a356c3.setIcon(icon_e2a094a567a4996df3422188e31db115);
+            
+    
+            var marker_08d50ab8b2d9c2863f17aa8e535e44f2 = L.marker(
+                [10.7769, 106.7009],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_0912cb28c6fd7b594d853f869340ad66 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7d55ab652637ef0d8de5b41ac6a772a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80e581e904cda085657d5c25737eb6fc = $(`<div id="html_80e581e904cda085657d5c25737eb6fc" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Ho Chi Minh City")'>Chọn Ho Chi Minh City</a></div>`)[0];
+                popup_7d55ab652637ef0d8de5b41ac6a772a4.setContent(html_80e581e904cda085657d5c25737eb6fc);
+            
+        
+
+        marker_08d50ab8b2d9c2863f17aa8e535e44f2.bindPopup(popup_7d55ab652637ef0d8de5b41ac6a772a4)
+        ;
+
+        
+    
+    
+            marker_08d50ab8b2d9c2863f17aa8e535e44f2.bindTooltip(
+                `<div>
+                     Ho Chi Minh City
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_08d50ab8b2d9c2863f17aa8e535e44f2.setIcon(icon_0912cb28c6fd7b594d853f869340ad66);
+            
+    
+            var marker_6548d3a9c6ac44f9c9bcbcfeebf673f4 = L.marker(
+                [16.0544, 108.2022],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_27b0d93ab67abd7c7bcf78e3a868614b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8522233eeb49903ce524e604dc16547f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e6d6e0897c6b7644e0ee1f0f7b0103b0 = $(`<div id="html_e6d6e0897c6b7644e0ee1f0f7b0103b0" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Đà Nẵng")'>Chọn Đà Nẵng</a></div>`)[0];
+                popup_8522233eeb49903ce524e604dc16547f.setContent(html_e6d6e0897c6b7644e0ee1f0f7b0103b0);
+            
+        
+
+        marker_6548d3a9c6ac44f9c9bcbcfeebf673f4.bindPopup(popup_8522233eeb49903ce524e604dc16547f)
+        ;
+
+        
+    
+    
+            marker_6548d3a9c6ac44f9c9bcbcfeebf673f4.bindTooltip(
+                `<div>
+                     Đà Nẵng
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6548d3a9c6ac44f9c9bcbcfeebf673f4.setIcon(icon_27b0d93ab67abd7c7bcf78e3a868614b);
+            
+    
+            var marker_3a2b8e0ab933b4245b67138a90464b2a = L.marker(
+                [20.8449, 106.6881],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_8b351ccd3af884f0c9c79072ca3fa35a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e507fc2e29de0c05c0bc8ad636994286 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f8ff1e833e0511c4335e5e52abd2e9d6 = $(`<div id="html_f8ff1e833e0511c4335e5e52abd2e9d6" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Hải Phòng")'>Chọn Hải Phòng</a></div>`)[0];
+                popup_e507fc2e29de0c05c0bc8ad636994286.setContent(html_f8ff1e833e0511c4335e5e52abd2e9d6);
+            
+        
+
+        marker_3a2b8e0ab933b4245b67138a90464b2a.bindPopup(popup_e507fc2e29de0c05c0bc8ad636994286)
+        ;
+
+        
+    
+    
+            marker_3a2b8e0ab933b4245b67138a90464b2a.bindTooltip(
+                `<div>
+                     Hải Phòng
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3a2b8e0ab933b4245b67138a90464b2a.setIcon(icon_8b351ccd3af884f0c9c79072ca3fa35a);
+            
+    
+            var marker_e1c106077bc09fa160093cba67ab0210 = L.marker(
+                [10.0452, 105.7469],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_234706008877898bddac7e0e8df7f13b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ea211e7013b5c9ba26f4442f84f1cded = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_706821079c077ec543fd0beaa5276d77 = $(`<div id="html_706821079c077ec543fd0beaa5276d77" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Cần Thơ")'>Chọn Cần Thơ</a></div>`)[0];
+                popup_ea211e7013b5c9ba26f4442f84f1cded.setContent(html_706821079c077ec543fd0beaa5276d77);
+            
+        
+
+        marker_e1c106077bc09fa160093cba67ab0210.bindPopup(popup_ea211e7013b5c9ba26f4442f84f1cded)
+        ;
+
+        
+    
+    
+            marker_e1c106077bc09fa160093cba67ab0210.bindTooltip(
+                `<div>
+                     Cần Thơ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e1c106077bc09fa160093cba67ab0210.setIcon(icon_234706008877898bddac7e0e8df7f13b);
+            
+    
+            var marker_fe0c3ee3cbba40d440a164e815bccbcb = L.marker(
+                [10.3864, 105.435],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_4e64acba41eb8cdfca650773528fb68d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d507ba695b8ffa940c9b7cb63f31c2e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_77f132a5a04f137ce3b4215b1750e1c2 = $(`<div id="html_77f132a5a04f137ce3b4215b1750e1c2" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("An Giang")'>Chọn An Giang</a></div>`)[0];
+                popup_d507ba695b8ffa940c9b7cb63f31c2e1.setContent(html_77f132a5a04f137ce3b4215b1750e1c2);
+            
+        
+
+        marker_fe0c3ee3cbba40d440a164e815bccbcb.bindPopup(popup_d507ba695b8ffa940c9b7cb63f31c2e1)
+        ;
+
+        
+    
+    
+            marker_fe0c3ee3cbba40d440a164e815bccbcb.bindTooltip(
+                `<div>
+                     An Giang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fe0c3ee3cbba40d440a164e815bccbcb.setIcon(icon_4e64acba41eb8cdfca650773528fb68d);
+            
+    
+            var marker_602aa8887fa8657242ac93a6f67f1577 = L.marker(
+                [10.345, 107.0843],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_0fcc4a5f475a238b981d900081f07b63 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3655983a6541209d9636a1c4f52f533b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f12f1054c6f339aaff903a58b7a5f45a = $(`<div id="html_f12f1054c6f339aaff903a58b7a5f45a" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Bà Rịa - Vũng Tàu")'>Chọn Bà Rịa - Vũng Tàu</a></div>`)[0];
+                popup_3655983a6541209d9636a1c4f52f533b.setContent(html_f12f1054c6f339aaff903a58b7a5f45a);
+            
+        
+
+        marker_602aa8887fa8657242ac93a6f67f1577.bindPopup(popup_3655983a6541209d9636a1c4f52f533b)
+        ;
+
+        
+    
+    
+            marker_602aa8887fa8657242ac93a6f67f1577.bindTooltip(
+                `<div>
+                     Bà Rịa - Vũng Tàu
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_602aa8887fa8657242ac93a6f67f1577.setIcon(icon_0fcc4a5f475a238b981d900081f07b63);
+            
+    
+            var marker_8df56ed71574c75939232a9f6bed062b = L.marker(
+                [21.2711, 106.1946],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_53c70b3810f3bf230c43b4ec16d745ac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ba54801bce3c585207610de0561c586 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2191c5c6f8b2ad8a31b58587233003fb = $(`<div id="html_2191c5c6f8b2ad8a31b58587233003fb" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Bắc Giang")'>Chọn Bắc Giang</a></div>`)[0];
+                popup_7ba54801bce3c585207610de0561c586.setContent(html_2191c5c6f8b2ad8a31b58587233003fb);
+            
+        
+
+        marker_8df56ed71574c75939232a9f6bed062b.bindPopup(popup_7ba54801bce3c585207610de0561c586)
+        ;
+
+        
+    
+    
+            marker_8df56ed71574c75939232a9f6bed062b.bindTooltip(
+                `<div>
+                     Bắc Giang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8df56ed71574c75939232a9f6bed062b.setIcon(icon_53c70b3810f3bf230c43b4ec16d745ac);
+            
+    
+            var marker_df025f8d83f72fa23ad78adc637b2afe = L.marker(
+                [22.145, 105.8348],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_9f39a8dab4d9fb02f93ee6ac2beec444 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1161d73f7b4b43c08efcb65074c1b627 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_74d4af69e78d3ab7a1d095a7adebef65 = $(`<div id="html_74d4af69e78d3ab7a1d095a7adebef65" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Bắc Kạn")'>Chọn Bắc Kạn</a></div>`)[0];
+                popup_1161d73f7b4b43c08efcb65074c1b627.setContent(html_74d4af69e78d3ab7a1d095a7adebef65);
+            
+        
+
+        marker_df025f8d83f72fa23ad78adc637b2afe.bindPopup(popup_1161d73f7b4b43c08efcb65074c1b627)
+        ;
+
+        
+    
+    
+            marker_df025f8d83f72fa23ad78adc637b2afe.bindTooltip(
+                `<div>
+                     Bắc Kạn
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_df025f8d83f72fa23ad78adc637b2afe.setIcon(icon_9f39a8dab4d9fb02f93ee6ac2beec444);
+            
+    
+            var marker_15decb66d4300c16dc05ad5c1f4714c5 = L.marker(
+                [9.2941, 105.7212],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_e636bdb26193ad20df2e23a68d846033 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5077fe951fb014662de42d5cc8dd828d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a378f9a3875cbbadab5356004f4954f6 = $(`<div id="html_a378f9a3875cbbadab5356004f4954f6" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Bạc Liêu")'>Chọn Bạc Liêu</a></div>`)[0];
+                popup_5077fe951fb014662de42d5cc8dd828d.setContent(html_a378f9a3875cbbadab5356004f4954f6);
+            
+        
+
+        marker_15decb66d4300c16dc05ad5c1f4714c5.bindPopup(popup_5077fe951fb014662de42d5cc8dd828d)
+        ;
+
+        
+    
+    
+            marker_15decb66d4300c16dc05ad5c1f4714c5.bindTooltip(
+                `<div>
+                     Bạc Liêu
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_15decb66d4300c16dc05ad5c1f4714c5.setIcon(icon_e636bdb26193ad20df2e23a68d846033);
+            
+    
+            var marker_8de95664152147a37ad16c06a8ce3b36 = L.marker(
+                [21.1861, 106.0763],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_8cc17a651e5f06f531782c175ade1849 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e56bca39587d45760cc7f258bd04a3fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aee876c0d57f960fa6f1c9809d29159e = $(`<div id="html_aee876c0d57f960fa6f1c9809d29159e" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Bắc Ninh")'>Chọn Bắc Ninh</a></div>`)[0];
+                popup_e56bca39587d45760cc7f258bd04a3fe.setContent(html_aee876c0d57f960fa6f1c9809d29159e);
+            
+        
+
+        marker_8de95664152147a37ad16c06a8ce3b36.bindPopup(popup_e56bca39587d45760cc7f258bd04a3fe)
+        ;
+
+        
+    
+    
+            marker_8de95664152147a37ad16c06a8ce3b36.bindTooltip(
+                `<div>
+                     Bắc Ninh
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8de95664152147a37ad16c06a8ce3b36.setIcon(icon_8cc17a651e5f06f531782c175ade1849);
+            
+    
+            var marker_1d4ee55cbf76b97f002b6aacf807eebf = L.marker(
+                [10.2341, 106.3758],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_b72a326396dba2c72d25bff3809407a3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_da91753f8328871a8fd37efb288588c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6b2923187e2138ff7eb294d110b08884 = $(`<div id="html_6b2923187e2138ff7eb294d110b08884" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Bến Tre")'>Chọn Bến Tre</a></div>`)[0];
+                popup_da91753f8328871a8fd37efb288588c8.setContent(html_6b2923187e2138ff7eb294d110b08884);
+            
+        
+
+        marker_1d4ee55cbf76b97f002b6aacf807eebf.bindPopup(popup_da91753f8328871a8fd37efb288588c8)
+        ;
+
+        
+    
+    
+            marker_1d4ee55cbf76b97f002b6aacf807eebf.bindTooltip(
+                `<div>
+                     Bến Tre
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1d4ee55cbf76b97f002b6aacf807eebf.setIcon(icon_b72a326396dba2c72d25bff3809407a3);
+            
+    
+            var marker_d9b72a1331efbde56b116f55bddf8c24 = L.marker(
+                [13.782, 109.2196],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_82bb9c6cd0f73b85c0893a67de4073d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08e0756db1281f113cb1318de8269aee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1f6ca2595e8dd42dafecdf8fdd5c3de8 = $(`<div id="html_1f6ca2595e8dd42dafecdf8fdd5c3de8" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Bình Định")'>Chọn Bình Định</a></div>`)[0];
+                popup_08e0756db1281f113cb1318de8269aee.setContent(html_1f6ca2595e8dd42dafecdf8fdd5c3de8);
+            
+        
+
+        marker_d9b72a1331efbde56b116f55bddf8c24.bindPopup(popup_08e0756db1281f113cb1318de8269aee)
+        ;
+
+        
+    
+    
+            marker_d9b72a1331efbde56b116f55bddf8c24.bindTooltip(
+                `<div>
+                     Bình Định
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d9b72a1331efbde56b116f55bddf8c24.setIcon(icon_82bb9c6cd0f73b85c0893a67de4073d2);
+            
+    
+            var marker_100bc1e8f9d791b2cb05b618499d3015 = L.marker(
+                [10.9804, 106.6519],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_b802b226bdc0ab80b92f8e5184e5f9f2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bbeed878472cf85b79739088f12cd7c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_284efe190338b3b73a361a1d3e579c71 = $(`<div id="html_284efe190338b3b73a361a1d3e579c71" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Bình Dương")'>Chọn Bình Dương</a></div>`)[0];
+                popup_bbeed878472cf85b79739088f12cd7c7.setContent(html_284efe190338b3b73a361a1d3e579c71);
+            
+        
+
+        marker_100bc1e8f9d791b2cb05b618499d3015.bindPopup(popup_bbeed878472cf85b79739088f12cd7c7)
+        ;
+
+        
+    
+    
+            marker_100bc1e8f9d791b2cb05b618499d3015.bindTooltip(
+                `<div>
+                     Bình Dương
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_100bc1e8f9d791b2cb05b618499d3015.setIcon(icon_b802b226bdc0ab80b92f8e5184e5f9f2);
+            
+    
+            var marker_702ff15b7c87523f5097b8b323a204f8 = L.marker(
+                [11.7512, 106.9055],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_c3188ef6dae90226dd0499b2d47a60cf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_95291dbdc4a15f3473d0e5b360c8d5b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_56165e87b71b9c86807175ac18beb64b = $(`<div id="html_56165e87b71b9c86807175ac18beb64b" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Bình Phước")'>Chọn Bình Phước</a></div>`)[0];
+                popup_95291dbdc4a15f3473d0e5b360c8d5b2.setContent(html_56165e87b71b9c86807175ac18beb64b);
+            
+        
+
+        marker_702ff15b7c87523f5097b8b323a204f8.bindPopup(popup_95291dbdc4a15f3473d0e5b360c8d5b2)
+        ;
+
+        
+    
+    
+            marker_702ff15b7c87523f5097b8b323a204f8.bindTooltip(
+                `<div>
+                     Bình Phước
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_702ff15b7c87523f5097b8b323a204f8.setIcon(icon_c3188ef6dae90226dd0499b2d47a60cf);
+            
+    
+            var marker_cd1d4823903b3bf5faf651f8a8b1d402 = L.marker(
+                [11.1015, 108.1094],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_2937d99242a04db9295241cf6dd76d98 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5f6ffa1adbfc39649ce6bb1024ee199b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab6198b96ccb575fa4e7c29c06eba94a = $(`<div id="html_ab6198b96ccb575fa4e7c29c06eba94a" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Bình Thuận")'>Chọn Bình Thuận</a></div>`)[0];
+                popup_5f6ffa1adbfc39649ce6bb1024ee199b.setContent(html_ab6198b96ccb575fa4e7c29c06eba94a);
+            
+        
+
+        marker_cd1d4823903b3bf5faf651f8a8b1d402.bindPopup(popup_5f6ffa1adbfc39649ce6bb1024ee199b)
+        ;
+
+        
+    
+    
+            marker_cd1d4823903b3bf5faf651f8a8b1d402.bindTooltip(
+                `<div>
+                     Bình Thuận
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cd1d4823903b3bf5faf651f8a8b1d402.setIcon(icon_2937d99242a04db9295241cf6dd76d98);
+            
+    
+            var marker_ef96e2b95fea9a149d3e4b2d19b6f720 = L.marker(
+                [9.1766, 105.1506],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_121b1cbbd70b8955d0d0ac2e5e086e71 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_26ac13dfb05bf5f1c2ac3018195de71f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4cf35b3a7ff44632e7b462f3e9247c35 = $(`<div id="html_4cf35b3a7ff44632e7b462f3e9247c35" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Cà Mau")'>Chọn Cà Mau</a></div>`)[0];
+                popup_26ac13dfb05bf5f1c2ac3018195de71f.setContent(html_4cf35b3a7ff44632e7b462f3e9247c35);
+            
+        
+
+        marker_ef96e2b95fea9a149d3e4b2d19b6f720.bindPopup(popup_26ac13dfb05bf5f1c2ac3018195de71f)
+        ;
+
+        
+    
+    
+            marker_ef96e2b95fea9a149d3e4b2d19b6f720.bindTooltip(
+                `<div>
+                     Cà Mau
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ef96e2b95fea9a149d3e4b2d19b6f720.setIcon(icon_121b1cbbd70b8955d0d0ac2e5e086e71);
+            
+    
+            var marker_a44117586274737d8a43041a6f310d58 = L.marker(
+                [22.6658, 106.2579],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_f0eb6714370451e2b1481538b8fe7f3a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bec8f1ebee445bbefbee223f91458568 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d9183978b98cbce6dbf0fde4112159e = $(`<div id="html_9d9183978b98cbce6dbf0fde4112159e" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Cao Bằng")'>Chọn Cao Bằng</a></div>`)[0];
+                popup_bec8f1ebee445bbefbee223f91458568.setContent(html_9d9183978b98cbce6dbf0fde4112159e);
+            
+        
+
+        marker_a44117586274737d8a43041a6f310d58.bindPopup(popup_bec8f1ebee445bbefbee223f91458568)
+        ;
+
+        
+    
+    
+            marker_a44117586274737d8a43041a6f310d58.bindTooltip(
+                `<div>
+                     Cao Bằng
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a44117586274737d8a43041a6f310d58.setIcon(icon_f0eb6714370451e2b1481538b8fe7f3a);
+            
+    
+            var marker_da309b6c461e8edd1fa62848d525ce6b = L.marker(
+                [12.7101, 108.2378],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_65739ec4636491462b607b897d7e0569 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c5ac5b4cc7ffcd8c01710833821e055e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d98fc1eb0a5585757ba2e2f5e39a80e0 = $(`<div id="html_d98fc1eb0a5585757ba2e2f5e39a80e0" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Đắk Lắk")'>Chọn Đắk Lắk</a></div>`)[0];
+                popup_c5ac5b4cc7ffcd8c01710833821e055e.setContent(html_d98fc1eb0a5585757ba2e2f5e39a80e0);
+            
+        
+
+        marker_da309b6c461e8edd1fa62848d525ce6b.bindPopup(popup_c5ac5b4cc7ffcd8c01710833821e055e)
+        ;
+
+        
+    
+    
+            marker_da309b6c461e8edd1fa62848d525ce6b.bindTooltip(
+                `<div>
+                     Đắk Lắk
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_da309b6c461e8edd1fa62848d525ce6b.setIcon(icon_65739ec4636491462b607b897d7e0569);
+            
+    
+            var marker_7101b1f8e4011d69e213f793481628fb = L.marker(
+                [12.1356, 107.6085],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_082efb5dac46745aba46398bdca784e1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_047f7f3fbb490b79f79f97b14c0e7cf2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eeaebe4c3bfc2aebbafd2cccd6b64678 = $(`<div id="html_eeaebe4c3bfc2aebbafd2cccd6b64678" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Đắk Nông")'>Chọn Đắk Nông</a></div>`)[0];
+                popup_047f7f3fbb490b79f79f97b14c0e7cf2.setContent(html_eeaebe4c3bfc2aebbafd2cccd6b64678);
+            
+        
+
+        marker_7101b1f8e4011d69e213f793481628fb.bindPopup(popup_047f7f3fbb490b79f79f97b14c0e7cf2)
+        ;
+
+        
+    
+    
+            marker_7101b1f8e4011d69e213f793481628fb.bindTooltip(
+                `<div>
+                     Đắk Nông
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7101b1f8e4011d69e213f793481628fb.setIcon(icon_082efb5dac46745aba46398bdca784e1);
+            
+    
+            var marker_fb8ce06374e8fecd80f7eb0082e67ae7 = L.marker(
+                [21.3891, 103.0175],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_c40bbbf007c609b34a912a307045a6bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_22edde08bea26c01a2ebfed9862d1efa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4200a6b760747761c5ec8a99a647e810 = $(`<div id="html_4200a6b760747761c5ec8a99a647e810" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Điện Biên")'>Chọn Điện Biên</a></div>`)[0];
+                popup_22edde08bea26c01a2ebfed9862d1efa.setContent(html_4200a6b760747761c5ec8a99a647e810);
+            
+        
+
+        marker_fb8ce06374e8fecd80f7eb0082e67ae7.bindPopup(popup_22edde08bea26c01a2ebfed9862d1efa)
+        ;
+
+        
+    
+    
+            marker_fb8ce06374e8fecd80f7eb0082e67ae7.bindTooltip(
+                `<div>
+                     Điện Biên
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fb8ce06374e8fecd80f7eb0082e67ae7.setIcon(icon_c40bbbf007c609b34a912a307045a6bb);
+            
+    
+            var marker_8b58e3523b2694ce1dbd8f3efdf66e2c = L.marker(
+                [10.9453, 106.8243],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_bbb0ee25fa546d7dbf74d9d0f60aebd2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9d96d8372795796bc771e34708319b78 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6a693aa304db07ac9ff6a48b6719fb73 = $(`<div id="html_6a693aa304db07ac9ff6a48b6719fb73" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Đồng Nai")'>Chọn Đồng Nai</a></div>`)[0];
+                popup_9d96d8372795796bc771e34708319b78.setContent(html_6a693aa304db07ac9ff6a48b6719fb73);
+            
+        
+
+        marker_8b58e3523b2694ce1dbd8f3efdf66e2c.bindPopup(popup_9d96d8372795796bc771e34708319b78)
+        ;
+
+        
+    
+    
+            marker_8b58e3523b2694ce1dbd8f3efdf66e2c.bindTooltip(
+                `<div>
+                     Đồng Nai
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8b58e3523b2694ce1dbd8f3efdf66e2c.setIcon(icon_bbb0ee25fa546d7dbf74d9d0f60aebd2);
+            
+    
+            var marker_48b20834c8c3b0556f1a1007c83fe608 = L.marker(
+                [10.612, 105.7553],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_4fff1d7cc65ce4c46116e05ac5934f31 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2f4da60ff4c643fca98cb4c500ebc772 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b997f93683198163d4fc62d0428d8956 = $(`<div id="html_b997f93683198163d4fc62d0428d8956" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Đồng Tháp")'>Chọn Đồng Tháp</a></div>`)[0];
+                popup_2f4da60ff4c643fca98cb4c500ebc772.setContent(html_b997f93683198163d4fc62d0428d8956);
+            
+        
+
+        marker_48b20834c8c3b0556f1a1007c83fe608.bindPopup(popup_2f4da60ff4c643fca98cb4c500ebc772)
+        ;
+
+        
+    
+    
+            marker_48b20834c8c3b0556f1a1007c83fe608.bindTooltip(
+                `<div>
+                     Đồng Tháp
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_48b20834c8c3b0556f1a1007c83fe608.setIcon(icon_4fff1d7cc65ce4c46116e05ac5934f31);
+            
+    
+            var marker_39348a503ca1e97b5199b9af8c15d764 = L.marker(
+                [13.807, 107.9834],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_1d7311cf29a0e1f6b0e9f1bb8b34f3bd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4230e4c8b0da52599f92cbd54250b675 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1147fe8c9dc5c74683bad69c1ceb73bc = $(`<div id="html_1147fe8c9dc5c74683bad69c1ceb73bc" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Gia Lai")'>Chọn Gia Lai</a></div>`)[0];
+                popup_4230e4c8b0da52599f92cbd54250b675.setContent(html_1147fe8c9dc5c74683bad69c1ceb73bc);
+            
+        
+
+        marker_39348a503ca1e97b5199b9af8c15d764.bindPopup(popup_4230e4c8b0da52599f92cbd54250b675)
+        ;
+
+        
+    
+    
+            marker_39348a503ca1e97b5199b9af8c15d764.bindTooltip(
+                `<div>
+                     Gia Lai
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_39348a503ca1e97b5199b9af8c15d764.setIcon(icon_1d7311cf29a0e1f6b0e9f1bb8b34f3bd);
+            
+    
+            var marker_722518ff6e1df4247d94bf0b72a67804 = L.marker(
+                [22.8233, 104.9836],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_7686b167ae19d3a5cdad56df669ad69f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d2c8005f12a89428e288ccaab107e69b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ff0f52ba0a525063f0061916f2d71c13 = $(`<div id="html_ff0f52ba0a525063f0061916f2d71c13" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Hà Giang")'>Chọn Hà Giang</a></div>`)[0];
+                popup_d2c8005f12a89428e288ccaab107e69b.setContent(html_ff0f52ba0a525063f0061916f2d71c13);
+            
+        
+
+        marker_722518ff6e1df4247d94bf0b72a67804.bindPopup(popup_d2c8005f12a89428e288ccaab107e69b)
+        ;
+
+        
+    
+    
+            marker_722518ff6e1df4247d94bf0b72a67804.bindTooltip(
+                `<div>
+                     Hà Giang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_722518ff6e1df4247d94bf0b72a67804.setIcon(icon_7686b167ae19d3a5cdad56df669ad69f);
+            
+    
+            var marker_f4e0f841e65d0a37b8aee38c64da6336 = L.marker(
+                [20.5346, 105.9229],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_fa80045b569c4f296d58b496ea55c7d1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8442cebb3f8883f6e5b6b5d2d513f11c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d75ea5b7f4716f66843a3f8e8610805 = $(`<div id="html_8d75ea5b7f4716f66843a3f8e8610805" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Hà Nam")'>Chọn Hà Nam</a></div>`)[0];
+                popup_8442cebb3f8883f6e5b6b5d2d513f11c.setContent(html_8d75ea5b7f4716f66843a3f8e8610805);
+            
+        
+
+        marker_f4e0f841e65d0a37b8aee38c64da6336.bindPopup(popup_8442cebb3f8883f6e5b6b5d2d513f11c)
+        ;
+
+        
+    
+    
+            marker_f4e0f841e65d0a37b8aee38c64da6336.bindTooltip(
+                `<div>
+                     Hà Nam
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f4e0f841e65d0a37b8aee38c64da6336.setIcon(icon_fa80045b569c4f296d58b496ea55c7d1);
+            
+    
+            var marker_f8d59ddac711831011d770bd26a9e598 = L.marker(
+                [18.355, 105.8933],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_e0000b3b9d5460c8a96b3de941fb13d3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_000df7eacdad10d87efb39b495384970 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6264c269a50e690eaa83ceed922ffc3b = $(`<div id="html_6264c269a50e690eaa83ceed922ffc3b" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Hà Tĩnh")'>Chọn Hà Tĩnh</a></div>`)[0];
+                popup_000df7eacdad10d87efb39b495384970.setContent(html_6264c269a50e690eaa83ceed922ffc3b);
+            
+        
+
+        marker_f8d59ddac711831011d770bd26a9e598.bindPopup(popup_000df7eacdad10d87efb39b495384970)
+        ;
+
+        
+    
+    
+            marker_f8d59ddac711831011d770bd26a9e598.bindTooltip(
+                `<div>
+                     Hà Tĩnh
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f8d59ddac711831011d770bd26a9e598.setIcon(icon_e0000b3b9d5460c8a96b3de941fb13d3);
+            
+    
+            var marker_7e298e154cfc9c6e4457948846a81b6b = L.marker(
+                [9.7847, 105.4701],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_08098d468a8cfb342485bfa7009dc0b6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f5aafdb26f00ae8f2dd2fe7ce836485f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d257fdeaded23a77c873af7ca95107b5 = $(`<div id="html_d257fdeaded23a77c873af7ca95107b5" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Hậu Giang")'>Chọn Hậu Giang</a></div>`)[0];
+                popup_f5aafdb26f00ae8f2dd2fe7ce836485f.setContent(html_d257fdeaded23a77c873af7ca95107b5);
+            
+        
+
+        marker_7e298e154cfc9c6e4457948846a81b6b.bindPopup(popup_f5aafdb26f00ae8f2dd2fe7ce836485f)
+        ;
+
+        
+    
+    
+            marker_7e298e154cfc9c6e4457948846a81b6b.bindTooltip(
+                `<div>
+                     Hậu Giang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7e298e154cfc9c6e4457948846a81b6b.setIcon(icon_08098d468a8cfb342485bfa7009dc0b6);
+            
+    
+            var marker_ad72e5951f91782ddfdf69cfd2072635 = L.marker(
+                [20.812, 105.3376],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_08823b5538de9606a2b744af7296b85e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a45165925d5dc5e75981ab06445c63d3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dedbdcdcdcb265f7f80783b161f8f060 = $(`<div id="html_dedbdcdcdcb265f7f80783b161f8f060" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Hòa Bình")'>Chọn Hòa Bình</a></div>`)[0];
+                popup_a45165925d5dc5e75981ab06445c63d3.setContent(html_dedbdcdcdcb265f7f80783b161f8f060);
+            
+        
+
+        marker_ad72e5951f91782ddfdf69cfd2072635.bindPopup(popup_a45165925d5dc5e75981ab06445c63d3)
+        ;
+
+        
+    
+    
+            marker_ad72e5951f91782ddfdf69cfd2072635.bindTooltip(
+                `<div>
+                     Hòa Bình
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ad72e5951f91782ddfdf69cfd2072635.setIcon(icon_08823b5538de9606a2b744af7296b85e);
+            
+    
+            var marker_ff8ee0ee3125cb884aa97d3412885eb4 = L.marker(
+                [20.6469, 106.0512],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_410f72c4f2ad6d9fe87d30df5045a7d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_585cdd66fd8d83eb215a73ba8e38a3c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_583027963c3567e60926a47dedf76e01 = $(`<div id="html_583027963c3567e60926a47dedf76e01" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Hưng Yên")'>Chọn Hưng Yên</a></div>`)[0];
+                popup_585cdd66fd8d83eb215a73ba8e38a3c8.setContent(html_583027963c3567e60926a47dedf76e01);
+            
+        
+
+        marker_ff8ee0ee3125cb884aa97d3412885eb4.bindPopup(popup_585cdd66fd8d83eb215a73ba8e38a3c8)
+        ;
+
+        
+    
+    
+            marker_ff8ee0ee3125cb884aa97d3412885eb4.bindTooltip(
+                `<div>
+                     Hưng Yên
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ff8ee0ee3125cb884aa97d3412885eb4.setIcon(icon_410f72c4f2ad6d9fe87d30df5045a7d7);
+            
+    
+            var marker_7d35c8c493db1a2d13e98439216026e1 = L.marker(
+                [12.245, 109.1943],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_e569b2c965c84a36ddc4c0b858f704f2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8451f83fda67f7b37bfa0753063e9907 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e630827c05648ae82e6c058b35d0991a = $(`<div id="html_e630827c05648ae82e6c058b35d0991a" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Khánh Hòa")'>Chọn Khánh Hòa</a></div>`)[0];
+                popup_8451f83fda67f7b37bfa0753063e9907.setContent(html_e630827c05648ae82e6c058b35d0991a);
+            
+        
+
+        marker_7d35c8c493db1a2d13e98439216026e1.bindPopup(popup_8451f83fda67f7b37bfa0753063e9907)
+        ;
+
+        
+    
+    
+            marker_7d35c8c493db1a2d13e98439216026e1.bindTooltip(
+                `<div>
+                     Khánh Hòa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7d35c8c493db1a2d13e98439216026e1.setIcon(icon_e569b2c965c84a36ddc4c0b858f704f2);
+            
+    
+            var marker_e8254dfa343b2a32095ed1bd30d22fa5 = L.marker(
+                [9.8252, 105.1259],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_7998b08c3518e66ac78e42f847dbd3de = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_02f6b953bdfb35ed33bc43afde09854a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c3889d4805f08aa9f3f95766a7db5d44 = $(`<div id="html_c3889d4805f08aa9f3f95766a7db5d44" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Kiên Giang")'>Chọn Kiên Giang</a></div>`)[0];
+                popup_02f6b953bdfb35ed33bc43afde09854a.setContent(html_c3889d4805f08aa9f3f95766a7db5d44);
+            
+        
+
+        marker_e8254dfa343b2a32095ed1bd30d22fa5.bindPopup(popup_02f6b953bdfb35ed33bc43afde09854a)
+        ;
+
+        
+    
+    
+            marker_e8254dfa343b2a32095ed1bd30d22fa5.bindTooltip(
+                `<div>
+                     Kiên Giang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e8254dfa343b2a32095ed1bd30d22fa5.setIcon(icon_7998b08c3518e66ac78e42f847dbd3de);
+            
+    
+            var marker_35bbf5a961af5b900221ab5f7b9d8631 = L.marker(
+                [14.3498, 108.0076],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_0bad147076bf42245bd7efd0baa5e036 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f678a97b56ee6257ba2efcf60091bc73 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52bbe79bfd65b6e56ca742fb6d55ec96 = $(`<div id="html_52bbe79bfd65b6e56ca742fb6d55ec96" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Kon Tum")'>Chọn Kon Tum</a></div>`)[0];
+                popup_f678a97b56ee6257ba2efcf60091bc73.setContent(html_52bbe79bfd65b6e56ca742fb6d55ec96);
+            
+        
+
+        marker_35bbf5a961af5b900221ab5f7b9d8631.bindPopup(popup_f678a97b56ee6257ba2efcf60091bc73)
+        ;
+
+        
+    
+    
+            marker_35bbf5a961af5b900221ab5f7b9d8631.bindTooltip(
+                `<div>
+                     Kon Tum
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_35bbf5a961af5b900221ab5f7b9d8631.setIcon(icon_0bad147076bf42245bd7efd0baa5e036);
+            
+    
+            var marker_823bfa3b27ebded92244c8820c91419f = L.marker(
+                [22.3964, 103.4589],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_f29113067f1f0b0ec9990bddd5c2baef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8d54ec1f300b04d404e292de7161a5e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e235772add062f6c899655ed2d0e1981 = $(`<div id="html_e235772add062f6c899655ed2d0e1981" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Lai Châu")'>Chọn Lai Châu</a></div>`)[0];
+                popup_f8d54ec1f300b04d404e292de7161a5e.setContent(html_e235772add062f6c899655ed2d0e1981);
+            
+        
+
+        marker_823bfa3b27ebded92244c8820c91419f.bindPopup(popup_f8d54ec1f300b04d404e292de7161a5e)
+        ;
+
+        
+    
+    
+            marker_823bfa3b27ebded92244c8820c91419f.bindTooltip(
+                `<div>
+                     Lai Châu
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_823bfa3b27ebded92244c8820c91419f.setIcon(icon_f29113067f1f0b0ec9990bddd5c2baef);
+            
+    
+            var marker_40f728c34b8ff3960434539af1c7e34f = L.marker(
+                [11.9404, 108.4583],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_02ac8f4cb0199a055cf70f7c05e0a9df = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_479fe9ec9bb1f8418c6faa1c89e8d7de = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7faefee00968883f0f56d3ff191ca146 = $(`<div id="html_7faefee00968883f0f56d3ff191ca146" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Lâm Đồng")'>Chọn Lâm Đồng</a></div>`)[0];
+                popup_479fe9ec9bb1f8418c6faa1c89e8d7de.setContent(html_7faefee00968883f0f56d3ff191ca146);
+            
+        
+
+        marker_40f728c34b8ff3960434539af1c7e34f.bindPopup(popup_479fe9ec9bb1f8418c6faa1c89e8d7de)
+        ;
+
+        
+    
+    
+            marker_40f728c34b8ff3960434539af1c7e34f.bindTooltip(
+                `<div>
+                     Lâm Đồng
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_40f728c34b8ff3960434539af1c7e34f.setIcon(icon_02ac8f4cb0199a055cf70f7c05e0a9df);
+            
+    
+            var marker_2ce149e830a5c2b1c4a679dfda1e1ed4 = L.marker(
+                [21.8531, 106.761],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_ac79f0cf4c1d4035c905daf78954219b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b4f4d35f2b2884daede02bef30e0b01a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5fe41acb9bc36628925a21b080d5b01e = $(`<div id="html_5fe41acb9bc36628925a21b080d5b01e" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Lạng Sơn")'>Chọn Lạng Sơn</a></div>`)[0];
+                popup_b4f4d35f2b2884daede02bef30e0b01a.setContent(html_5fe41acb9bc36628925a21b080d5b01e);
+            
+        
+
+        marker_2ce149e830a5c2b1c4a679dfda1e1ed4.bindPopup(popup_b4f4d35f2b2884daede02bef30e0b01a)
+        ;
+
+        
+    
+    
+            marker_2ce149e830a5c2b1c4a679dfda1e1ed4.bindTooltip(
+                `<div>
+                     Lạng Sơn
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2ce149e830a5c2b1c4a679dfda1e1ed4.setIcon(icon_ac79f0cf4c1d4035c905daf78954219b);
+            
+    
+            var marker_2acb9a0f9791d6ecdedd82542c2158b5 = L.marker(
+                [22.4875, 103.9722],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_49eef3e7b6c5decf38846e92bbc52669 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cacfb3821cf2218df8e2504fc9ba693d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ccabbf270b7b8e2f8df24995425ea19e = $(`<div id="html_ccabbf270b7b8e2f8df24995425ea19e" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Lào Cai")'>Chọn Lào Cai</a></div>`)[0];
+                popup_cacfb3821cf2218df8e2504fc9ba693d.setContent(html_ccabbf270b7b8e2f8df24995425ea19e);
+            
+        
+
+        marker_2acb9a0f9791d6ecdedd82542c2158b5.bindPopup(popup_cacfb3821cf2218df8e2504fc9ba693d)
+        ;
+
+        
+    
+    
+            marker_2acb9a0f9791d6ecdedd82542c2158b5.bindTooltip(
+                `<div>
+                     Lào Cai
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2acb9a0f9791d6ecdedd82542c2158b5.setIcon(icon_49eef3e7b6c5decf38846e92bbc52669);
+            
+    
+            var marker_1fa9453297aba4ec7c78508532b8e8d6 = L.marker(
+                [10.5397, 106.411],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_27a53254051882545c6ebbf9e8264fce = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c7c53ecb206c0571a27b32b97d0e0403 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2a78d8e7130d92901b7a507d08df14e = $(`<div id="html_f2a78d8e7130d92901b7a507d08df14e" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Long An")'>Chọn Long An</a></div>`)[0];
+                popup_c7c53ecb206c0571a27b32b97d0e0403.setContent(html_f2a78d8e7130d92901b7a507d08df14e);
+            
+        
+
+        marker_1fa9453297aba4ec7c78508532b8e8d6.bindPopup(popup_c7c53ecb206c0571a27b32b97d0e0403)
+        ;
+
+        
+    
+    
+            marker_1fa9453297aba4ec7c78508532b8e8d6.bindTooltip(
+                `<div>
+                     Long An
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1fa9453297aba4ec7c78508532b8e8d6.setIcon(icon_27a53254051882545c6ebbf9e8264fce);
+            
+    
+            var marker_412907664e293d84128339116dbca63e = L.marker(
+                [20.4388, 106.1621],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_8c95faf6bab88d0b420a5e9c2e72ffd2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c2297612e8098af755a2d61cf47ed36 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94cefab881df6d0aad794bfdb1bae04d = $(`<div id="html_94cefab881df6d0aad794bfdb1bae04d" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Nam Định")'>Chọn Nam Định</a></div>`)[0];
+                popup_4c2297612e8098af755a2d61cf47ed36.setContent(html_94cefab881df6d0aad794bfdb1bae04d);
+            
+        
+
+        marker_412907664e293d84128339116dbca63e.bindPopup(popup_4c2297612e8098af755a2d61cf47ed36)
+        ;
+
+        
+    
+    
+            marker_412907664e293d84128339116dbca63e.bindTooltip(
+                `<div>
+                     Nam Định
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_412907664e293d84128339116dbca63e.setIcon(icon_8c95faf6bab88d0b420a5e9c2e72ffd2);
+            
+    
+            var marker_731489837ea0b5faeee2fe49f338552a = L.marker(
+                [18.6741, 105.6923],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_af0a95bbf9884e97151e262f67fccbdd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a7c21ccd1d5d11cc1c20cd5a5b7549ad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f7fc9682733ae5dde563e1edd278a36 = $(`<div id="html_0f7fc9682733ae5dde563e1edd278a36" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Nghệ An")'>Chọn Nghệ An</a></div>`)[0];
+                popup_a7c21ccd1d5d11cc1c20cd5a5b7549ad.setContent(html_0f7fc9682733ae5dde563e1edd278a36);
+            
+        
+
+        marker_731489837ea0b5faeee2fe49f338552a.bindPopup(popup_a7c21ccd1d5d11cc1c20cd5a5b7549ad)
+        ;
+
+        
+    
+    
+            marker_731489837ea0b5faeee2fe49f338552a.bindTooltip(
+                `<div>
+                     Nghệ An
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_731489837ea0b5faeee2fe49f338552a.setIcon(icon_af0a95bbf9884e97151e262f67fccbdd);
+            
+    
+            var marker_19766548e2dbfe4585b7a4a6d8be8709 = L.marker(
+                [20.2531, 105.9742],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_4fecec08bb15b0a0200669d12b40b805 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_797969f1c9f88b3f50481d6d30558261 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd3b310806d71f3dca2011546f959e3c = $(`<div id="html_bd3b310806d71f3dca2011546f959e3c" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Ninh Bình")'>Chọn Ninh Bình</a></div>`)[0];
+                popup_797969f1c9f88b3f50481d6d30558261.setContent(html_bd3b310806d71f3dca2011546f959e3c);
+            
+        
+
+        marker_19766548e2dbfe4585b7a4a6d8be8709.bindPopup(popup_797969f1c9f88b3f50481d6d30558261)
+        ;
+
+        
+    
+    
+            marker_19766548e2dbfe4585b7a4a6d8be8709.bindTooltip(
+                `<div>
+                     Ninh Bình
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_19766548e2dbfe4585b7a4a6d8be8709.setIcon(icon_4fecec08bb15b0a0200669d12b40b805);
+            
+    
+            var marker_d101afae4710cefaa27729a5dae13b23 = L.marker(
+                [11.5655, 108.9861],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_fc42b9941c732cef4bacccab746f5dae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e2bbf6331f87c8075006d7d23867d55a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_edc1e5fc9c75326a9ee83c48956f5e37 = $(`<div id="html_edc1e5fc9c75326a9ee83c48956f5e37" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Ninh Thuận")'>Chọn Ninh Thuận</a></div>`)[0];
+                popup_e2bbf6331f87c8075006d7d23867d55a.setContent(html_edc1e5fc9c75326a9ee83c48956f5e37);
+            
+        
+
+        marker_d101afae4710cefaa27729a5dae13b23.bindPopup(popup_e2bbf6331f87c8075006d7d23867d55a)
+        ;
+
+        
+    
+    
+            marker_d101afae4710cefaa27729a5dae13b23.bindTooltip(
+                `<div>
+                     Ninh Thuận
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d101afae4710cefaa27729a5dae13b23.setIcon(icon_fc42b9941c732cef4bacccab746f5dae);
+            
+    
+            var marker_5ff54f7a630f57ae338eb8170c62cdbc = L.marker(
+                [21.3226, 105.365],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_5a601e26ae73030a98f5def1ee16b669 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4539a32c32db193478c7f7611849c87e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ecaf9d4a9574be8a1a5a5d96fbb32895 = $(`<div id="html_ecaf9d4a9574be8a1a5a5d96fbb32895" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Phú Thọ")'>Chọn Phú Thọ</a></div>`)[0];
+                popup_4539a32c32db193478c7f7611849c87e.setContent(html_ecaf9d4a9574be8a1a5a5d96fbb32895);
+            
+        
+
+        marker_5ff54f7a630f57ae338eb8170c62cdbc.bindPopup(popup_4539a32c32db193478c7f7611849c87e)
+        ;
+
+        
+    
+    
+            marker_5ff54f7a630f57ae338eb8170c62cdbc.bindTooltip(
+                `<div>
+                     Phú Thọ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5ff54f7a630f57ae338eb8170c62cdbc.setIcon(icon_5a601e26ae73030a98f5def1ee16b669);
+            
+    
+            var marker_b005cda7d6a95d5e2066c7be32157211 = L.marker(
+                [13.0884, 109.292],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_a1bd07517a31e95f6caf8224d59d8292 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7c28f64bd606948ae6b0de0d6010f82c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_799490fd0eb5b91b15e4f94245a4116c = $(`<div id="html_799490fd0eb5b91b15e4f94245a4116c" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Phú Yên")'>Chọn Phú Yên</a></div>`)[0];
+                popup_7c28f64bd606948ae6b0de0d6010f82c.setContent(html_799490fd0eb5b91b15e4f94245a4116c);
+            
+        
+
+        marker_b005cda7d6a95d5e2066c7be32157211.bindPopup(popup_7c28f64bd606948ae6b0de0d6010f82c)
+        ;
+
+        
+    
+    
+            marker_b005cda7d6a95d5e2066c7be32157211.bindTooltip(
+                `<div>
+                     Phú Yên
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b005cda7d6a95d5e2066c7be32157211.setIcon(icon_a1bd07517a31e95f6caf8224d59d8292);
+            
+    
+            var marker_8ea201065abfad9c0f105390869164ce = L.marker(
+                [17.4702, 106.6222],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_4fd98fba8ef03cfb3a04d1f72cdf1d63 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ce61e72c3341b06f1cd3c0af7b7efd20 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_91d754db953b9d6434b58801f6639358 = $(`<div id="html_91d754db953b9d6434b58801f6639358" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Quảng Bình")'>Chọn Quảng Bình</a></div>`)[0];
+                popup_ce61e72c3341b06f1cd3c0af7b7efd20.setContent(html_91d754db953b9d6434b58801f6639358);
+            
+        
+
+        marker_8ea201065abfad9c0f105390869164ce.bindPopup(popup_ce61e72c3341b06f1cd3c0af7b7efd20)
+        ;
+
+        
+    
+    
+            marker_8ea201065abfad9c0f105390869164ce.bindTooltip(
+                `<div>
+                     Quảng Bình
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8ea201065abfad9c0f105390869164ce.setIcon(icon_4fd98fba8ef03cfb3a04d1f72cdf1d63);
+            
+    
+            var marker_c0ca10ec7d8a5dd7c24dea0731a18dd7 = L.marker(
+                [15.573, 108.474],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_7acf97c498d6867ace5772afd81aa9ed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_542bf3091988899c19a967f0968d8ffc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a345c9cf00e5ad07fbe09b8e298ab964 = $(`<div id="html_a345c9cf00e5ad07fbe09b8e298ab964" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Quảng Nam")'>Chọn Quảng Nam</a></div>`)[0];
+                popup_542bf3091988899c19a967f0968d8ffc.setContent(html_a345c9cf00e5ad07fbe09b8e298ab964);
+            
+        
+
+        marker_c0ca10ec7d8a5dd7c24dea0731a18dd7.bindPopup(popup_542bf3091988899c19a967f0968d8ffc)
+        ;
+
+        
+    
+    
+            marker_c0ca10ec7d8a5dd7c24dea0731a18dd7.bindTooltip(
+                `<div>
+                     Quảng Nam
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c0ca10ec7d8a5dd7c24dea0731a18dd7.setIcon(icon_7acf97c498d6867ace5772afd81aa9ed);
+            
+    
+            var marker_df9b1d2e32bcd842d72fcde2eb23bf71 = L.marker(
+                [15.1205, 108.8003],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_3f2a8725f9ac6ed117cf0b496ddfb31b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c7625b7c2d13ef6f71e5a0d658abe4f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3208a2d0e66076b6556a2152ecb93333 = $(`<div id="html_3208a2d0e66076b6556a2152ecb93333" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Quảng Ngãi")'>Chọn Quảng Ngãi</a></div>`)[0];
+                popup_c7625b7c2d13ef6f71e5a0d658abe4f1.setContent(html_3208a2d0e66076b6556a2152ecb93333);
+            
+        
+
+        marker_df9b1d2e32bcd842d72fcde2eb23bf71.bindPopup(popup_c7625b7c2d13ef6f71e5a0d658abe4f1)
+        ;
+
+        
+    
+    
+            marker_df9b1d2e32bcd842d72fcde2eb23bf71.bindTooltip(
+                `<div>
+                     Quảng Ngãi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_df9b1d2e32bcd842d72fcde2eb23bf71.setIcon(icon_3f2a8725f9ac6ed117cf0b496ddfb31b);
+            
+    
+            var marker_e7437a5319933ee0765703ea2e3d8ed5 = L.marker(
+                [20.9511, 107.0798],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_03140e679beeb6c2fd998994da038256 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3878e9c6617c333dbea8b85943a7188e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f416d19475a23ac204ccd16cc23e3a48 = $(`<div id="html_f416d19475a23ac204ccd16cc23e3a48" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Quảng Ninh")'>Chọn Quảng Ninh</a></div>`)[0];
+                popup_3878e9c6617c333dbea8b85943a7188e.setContent(html_f416d19475a23ac204ccd16cc23e3a48);
+            
+        
+
+        marker_e7437a5319933ee0765703ea2e3d8ed5.bindPopup(popup_3878e9c6617c333dbea8b85943a7188e)
+        ;
+
+        
+    
+    
+            marker_e7437a5319933ee0765703ea2e3d8ed5.bindTooltip(
+                `<div>
+                     Quảng Ninh
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e7437a5319933ee0765703ea2e3d8ed5.setIcon(icon_03140e679beeb6c2fd998994da038256);
+            
+    
+            var marker_50be4bb7b30aeaefa4b2e41ce462c0dd = L.marker(
+                [16.744, 107.1854],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_5921b50b3cc862b8cb23bf685eca5470 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a6da69648860589227b591703688a75f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_72ab84cf5faae205cdac309464e96438 = $(`<div id="html_72ab84cf5faae205cdac309464e96438" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Quảng Trị")'>Chọn Quảng Trị</a></div>`)[0];
+                popup_a6da69648860589227b591703688a75f.setContent(html_72ab84cf5faae205cdac309464e96438);
+            
+        
+
+        marker_50be4bb7b30aeaefa4b2e41ce462c0dd.bindPopup(popup_a6da69648860589227b591703688a75f)
+        ;
+
+        
+    
+    
+            marker_50be4bb7b30aeaefa4b2e41ce462c0dd.bindTooltip(
+                `<div>
+                     Quảng Trị
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_50be4bb7b30aeaefa4b2e41ce462c0dd.setIcon(icon_5921b50b3cc862b8cb23bf685eca5470);
+            
+    
+            var marker_d4b4bb8ca7084ad4e228361d611433f9 = L.marker(
+                [9.603, 105.9714],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_c5ecf1d18c1c456f947242f24eb0e9e3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a15e81e81ff8e3a7ade697584c34a06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_43b40137bb53b08b3ffbaab715939de4 = $(`<div id="html_43b40137bb53b08b3ffbaab715939de4" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Sóc Trăng")'>Chọn Sóc Trăng</a></div>`)[0];
+                popup_4a15e81e81ff8e3a7ade697584c34a06.setContent(html_43b40137bb53b08b3ffbaab715939de4);
+            
+        
+
+        marker_d4b4bb8ca7084ad4e228361d611433f9.bindPopup(popup_4a15e81e81ff8e3a7ade697584c34a06)
+        ;
+
+        
+    
+    
+            marker_d4b4bb8ca7084ad4e228361d611433f9.bindTooltip(
+                `<div>
+                     Sóc Trăng
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d4b4bb8ca7084ad4e228361d611433f9.setIcon(icon_c5ecf1d18c1c456f947242f24eb0e9e3);
+            
+    
+            var marker_b16b2096afc6d65217fe07e72f52e53e = L.marker(
+                [21.1245, 103.9185],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_6d84e5eaa300003ca1970bd48e7b501a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a0338b7aadb9247f5d02fa26014adc54 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5356095c32f50f873f2ae1ca3fdc62fa = $(`<div id="html_5356095c32f50f873f2ae1ca3fdc62fa" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Sơn La")'>Chọn Sơn La</a></div>`)[0];
+                popup_a0338b7aadb9247f5d02fa26014adc54.setContent(html_5356095c32f50f873f2ae1ca3fdc62fa);
+            
+        
+
+        marker_b16b2096afc6d65217fe07e72f52e53e.bindPopup(popup_a0338b7aadb9247f5d02fa26014adc54)
+        ;
+
+        
+    
+    
+            marker_b16b2096afc6d65217fe07e72f52e53e.bindTooltip(
+                `<div>
+                     Sơn La
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b16b2096afc6d65217fe07e72f52e53e.setIcon(icon_6d84e5eaa300003ca1970bd48e7b501a);
+            
+    
+            var marker_523dff1f5f09824d4c6c9a75da0e071f = L.marker(
+                [11.3142, 106.0986],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_ea073cb94b321213ffc9943d5fa5515b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2035ad082dca95cb44d87d1d3eab42c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7beeb1cf4353a7ac46219870971e67d5 = $(`<div id="html_7beeb1cf4353a7ac46219870971e67d5" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Tây Ninh")'>Chọn Tây Ninh</a></div>`)[0];
+                popup_2035ad082dca95cb44d87d1d3eab42c3.setContent(html_7beeb1cf4353a7ac46219870971e67d5);
+            
+        
+
+        marker_523dff1f5f09824d4c6c9a75da0e071f.bindPopup(popup_2035ad082dca95cb44d87d1d3eab42c3)
+        ;
+
+        
+    
+    
+            marker_523dff1f5f09824d4c6c9a75da0e071f.bindTooltip(
+                `<div>
+                     Tây Ninh
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_523dff1f5f09824d4c6c9a75da0e071f.setIcon(icon_ea073cb94b321213ffc9943d5fa5515b);
+            
+    
+            var marker_47e1537ad83947ea28648d3a5fc56d9c = L.marker(
+                [20.4464, 106.336],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_7ca785f8b359cf439b19f20565999eed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5d40aae1c4114da22424d1e4fce9cb00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d41ae9a7e913dad3b1c396cea838274 = $(`<div id="html_1d41ae9a7e913dad3b1c396cea838274" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Thái Bình")'>Chọn Thái Bình</a></div>`)[0];
+                popup_5d40aae1c4114da22424d1e4fce9cb00.setContent(html_1d41ae9a7e913dad3b1c396cea838274);
+            
+        
+
+        marker_47e1537ad83947ea28648d3a5fc56d9c.bindPopup(popup_5d40aae1c4114da22424d1e4fce9cb00)
+        ;
+
+        
+    
+    
+            marker_47e1537ad83947ea28648d3a5fc56d9c.bindTooltip(
+                `<div>
+                     Thái Bình
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_47e1537ad83947ea28648d3a5fc56d9c.setIcon(icon_7ca785f8b359cf439b19f20565999eed);
+            
+    
+            var marker_3756ba059092b4284e1d14b39d448687 = L.marker(
+                [21.5671, 105.8255],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_e28b1a243e6d939697d30e0b66bccef1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_03ad95e777e45a39a60559bf8fbd56ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e6ee90bd8cf26326fbc9b0da33bd2d87 = $(`<div id="html_e6ee90bd8cf26326fbc9b0da33bd2d87" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Thái Nguyên")'>Chọn Thái Nguyên</a></div>`)[0];
+                popup_03ad95e777e45a39a60559bf8fbd56ac.setContent(html_e6ee90bd8cf26326fbc9b0da33bd2d87);
+            
+        
+
+        marker_3756ba059092b4284e1d14b39d448687.bindPopup(popup_03ad95e777e45a39a60559bf8fbd56ac)
+        ;
+
+        
+    
+    
+            marker_3756ba059092b4284e1d14b39d448687.bindTooltip(
+                `<div>
+                     Thái Nguyên
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3756ba059092b4284e1d14b39d448687.setIcon(icon_e28b1a243e6d939697d30e0b66bccef1);
+            
+    
+            var marker_ea4ef2b66616aa2f1b46b993c8366ac3 = L.marker(
+                [19.8072, 105.7768],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_1f974c155d2d210be080ca46f8df85a2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_725f7ba86ff2ba8c1d1a6f4fd7d1e937 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97c918fb324a8d11c2000b6363059870 = $(`<div id="html_97c918fb324a8d11c2000b6363059870" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Thanh Hóa")'>Chọn Thanh Hóa</a></div>`)[0];
+                popup_725f7ba86ff2ba8c1d1a6f4fd7d1e937.setContent(html_97c918fb324a8d11c2000b6363059870);
+            
+        
+
+        marker_ea4ef2b66616aa2f1b46b993c8366ac3.bindPopup(popup_725f7ba86ff2ba8c1d1a6f4fd7d1e937)
+        ;
+
+        
+    
+    
+            marker_ea4ef2b66616aa2f1b46b993c8366ac3.bindTooltip(
+                `<div>
+                     Thanh Hóa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ea4ef2b66616aa2f1b46b993c8366ac3.setIcon(icon_1f974c155d2d210be080ca46f8df85a2);
+            
+    
+            var marker_efb7826fda24a35c9c6333c630c46b1c = L.marker(
+                [16.4637, 107.5909],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_bd9bfc4878e8ad84580e549c06a17e2f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a929890f8c742212432582b766ca0be8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fef2c22a6fc17fda1432d9e7f1a883b2 = $(`<div id="html_fef2c22a6fc17fda1432d9e7f1a883b2" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Thừa Thiên Huế")'>Chọn Thừa Thiên Huế</a></div>`)[0];
+                popup_a929890f8c742212432582b766ca0be8.setContent(html_fef2c22a6fc17fda1432d9e7f1a883b2);
+            
+        
+
+        marker_efb7826fda24a35c9c6333c630c46b1c.bindPopup(popup_a929890f8c742212432582b766ca0be8)
+        ;
+
+        
+    
+    
+            marker_efb7826fda24a35c9c6333c630c46b1c.bindTooltip(
+                `<div>
+                     Thừa Thiên Huế
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_efb7826fda24a35c9c6333c630c46b1c.setIcon(icon_bd9bfc4878e8ad84580e549c06a17e2f);
+            
+    
+            var marker_b4e8dee201d52d287709f8428774caf2 = L.marker(
+                [10.4112, 106.349],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_44a5472f25fe307d373cc192239a3c05 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_97e85af325543984ed682e8c37647de2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f95f7fa7279f8c4987fd11ca51bc5639 = $(`<div id="html_f95f7fa7279f8c4987fd11ca51bc5639" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Tiền Giang")'>Chọn Tiền Giang</a></div>`)[0];
+                popup_97e85af325543984ed682e8c37647de2.setContent(html_f95f7fa7279f8c4987fd11ca51bc5639);
+            
+        
+
+        marker_b4e8dee201d52d287709f8428774caf2.bindPopup(popup_97e85af325543984ed682e8c37647de2)
+        ;
+
+        
+    
+    
+            marker_b4e8dee201d52d287709f8428774caf2.bindTooltip(
+                `<div>
+                     Tiền Giang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b4e8dee201d52d287709f8428774caf2.setIcon(icon_44a5472f25fe307d373cc192239a3c05);
+            
+    
+            var marker_776a975a39f9e5efefbba71b0526eb62 = L.marker(
+                [9.9348, 106.3455],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_bc6389f782cb1030edc1dd03ba130547 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4dea47c73fc055fe149cbe3ee2409f5c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b38b59f2543aa13cc19289291505c96 = $(`<div id="html_1b38b59f2543aa13cc19289291505c96" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Trà Vinh")'>Chọn Trà Vinh</a></div>`)[0];
+                popup_4dea47c73fc055fe149cbe3ee2409f5c.setContent(html_1b38b59f2543aa13cc19289291505c96);
+            
+        
+
+        marker_776a975a39f9e5efefbba71b0526eb62.bindPopup(popup_4dea47c73fc055fe149cbe3ee2409f5c)
+        ;
+
+        
+    
+    
+            marker_776a975a39f9e5efefbba71b0526eb62.bindTooltip(
+                `<div>
+                     Trà Vinh
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_776a975a39f9e5efefbba71b0526eb62.setIcon(icon_bc6389f782cb1030edc1dd03ba130547);
+            
+    
+            var marker_5848f65884e58dd9180f0c8e59818a90 = L.marker(
+                [21.8117, 105.2177],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_5d83316b57a4398aa120773731c80a8f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_774fea02b76ca73fbb813392d6d79ad0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c7ee19ac41f23d1667c20e133e1f1be1 = $(`<div id="html_c7ee19ac41f23d1667c20e133e1f1be1" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Tuyên Quang")'>Chọn Tuyên Quang</a></div>`)[0];
+                popup_774fea02b76ca73fbb813392d6d79ad0.setContent(html_c7ee19ac41f23d1667c20e133e1f1be1);
+            
+        
+
+        marker_5848f65884e58dd9180f0c8e59818a90.bindPopup(popup_774fea02b76ca73fbb813392d6d79ad0)
+        ;
+
+        
+    
+    
+            marker_5848f65884e58dd9180f0c8e59818a90.bindTooltip(
+                `<div>
+                     Tuyên Quang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5848f65884e58dd9180f0c8e59818a90.setIcon(icon_5d83316b57a4398aa120773731c80a8f);
+            
+    
+            var marker_3579db46894e2f0a97726a19c784a9b3 = L.marker(
+                [10.251, 105.9724],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_d4abc9b307c67879c48dd4fae0c9c31b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9dfde0dd8943e3115569de777f423584 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_552d0272b395b7de425f623c68b1365d = $(`<div id="html_552d0272b395b7de425f623c68b1365d" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Vĩnh Long")'>Chọn Vĩnh Long</a></div>`)[0];
+                popup_9dfde0dd8943e3115569de777f423584.setContent(html_552d0272b395b7de425f623c68b1365d);
+            
+        
+
+        marker_3579db46894e2f0a97726a19c784a9b3.bindPopup(popup_9dfde0dd8943e3115569de777f423584)
+        ;
+
+        
+    
+    
+            marker_3579db46894e2f0a97726a19c784a9b3.bindTooltip(
+                `<div>
+                     Vĩnh Long
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3579db46894e2f0a97726a19c784a9b3.setIcon(icon_d4abc9b307c67879c48dd4fae0c9c31b);
+            
+    
+            var marker_67c23dba66d00006db4c7363ce3c2c6b = L.marker(
+                [21.3421, 105.5461],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_3d34991f10468cf8df633f6effa92534 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c4e983893f267e7ae85dde92288565ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_76f0118ada720bcb3d70e95095e4bb73 = $(`<div id="html_76f0118ada720bcb3d70e95095e4bb73" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Vĩnh Phúc")'>Chọn Vĩnh Phúc</a></div>`)[0];
+                popup_c4e983893f267e7ae85dde92288565ce.setContent(html_76f0118ada720bcb3d70e95095e4bb73);
+            
+        
+
+        marker_67c23dba66d00006db4c7363ce3c2c6b.bindPopup(popup_c4e983893f267e7ae85dde92288565ce)
+        ;
+
+        
+    
+    
+            marker_67c23dba66d00006db4c7363ce3c2c6b.bindTooltip(
+                `<div>
+                     Vĩnh Phúc
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_67c23dba66d00006db4c7363ce3c2c6b.setIcon(icon_3d34991f10468cf8df633f6effa92534);
+            
+    
+            var marker_e271fba2cca5830e2d6a7b9ac94bcd34 = L.marker(
+                [21.7223, 104.911],
+                {
+}
+            ).addTo(map_56a2ac97647b06843fde4e0899ec7cc6);
+        
+    
+            var icon_762e37e4585970724cea9c5c178045bc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a34714f7dca419f6652ca6923040c68f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2b4c40e84dbb857f4c1490540942d477 = $(`<div id="html_2b4c40e84dbb857f4c1490540942d477" style="width: 100.0%; height: 100.0%;"><a href='#' onclick='sendCity("Yên Bái")'>Chọn Yên Bái</a></div>`)[0];
+                popup_a34714f7dca419f6652ca6923040c68f.setContent(html_2b4c40e84dbb857f4c1490540942d477);
+            
+        
+
+        marker_e271fba2cca5830e2d6a7b9ac94bcd34.bindPopup(popup_a34714f7dca419f6652ca6923040c68f)
+        ;
+
+        
+    
+    
+            marker_e271fba2cca5830e2d6a7b9ac94bcd34.bindTooltip(
+                `<div>
+                     Yên Bái
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e271fba2cca5830e2d6a7b9ac94bcd34.setIcon(icon_762e37e4585970724cea9c5c178045bc);
+            
+</script>
+</html>
